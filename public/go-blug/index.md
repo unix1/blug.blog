@@ -1,6 +1,7 @@
 ---
 title: blug is now written in Go
 date: 2026-11-08
+featured_image: ./cover.svg
 ---
 
 Go [blug](https://github.com/unix1/blug)!
@@ -35,3 +36,5 @@ Content creation and editing remains the same. Write markdown, then use blug to 
 * The `public/` directory still holds all content to be deployed to the destination website.
 
 For more details on usage and hosting steps, see the [blug on GitHub](https://github.com/unix1/blug).
+
+Gopher by [Renee French](https://reneefrench.blogspot.com/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
