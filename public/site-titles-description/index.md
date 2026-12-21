@@ -1,6 +1,7 @@
 ---
 title: Site titles and description
 date: 2026-10-25
+featured_image: ./cover.svg
 ---
 
 > ℹ️ See [blug repo](https://github.com/unix1/blug) for updated information. As of November 2026 `blug` is an executable (written in Go) and no longer a script executed via `npm`.
